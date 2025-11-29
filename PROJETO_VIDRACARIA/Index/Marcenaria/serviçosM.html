@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../assets-ServiçosM/mobilefirst-SM.css" />
+    <link rel="stylesheet" href="../../assets-ServiçosM/media-querys.css" />
+    <link rel="icon" href="../img/favicon_io/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Fontes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500&family=Montserrat:wght@600;700&family=Poppins:wght@600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Serviços | Móveis Planejados</title>
+  </head>
+  <body id="ServicesM">
+    <header>
+      <!-- LOGO -->
+      <a href="../../index.html">
+        <img src="../../img/logos/LOGO-FUNDOBRANCO.png" alt="Logo-Grupo Alfa" />
+      </a>
+
+      <!-- ÍCONE BURGUER (só aparece no mobile) -->
+      <div class="burger-icon">
+        <label class="burger" for="burger">
+          <input class="line" type="checkbox" id="burger" />
+        </label>
+      </div>
+
+      <!-- MENU DESKTOP -->
+      <nav class="menu-header">
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../Index/SobreNós.html">Sobre Nós</a></li>
+
+          <li class="dropdown">
+            <a href="#">Serviços</a>
+            <ul class="dropdown-menu">
+              <li>
+                <a href="../../Index/Vidraçaria/ServiçosV.html"
+                  >Vidros e Esquadrias</a
+                >
+              </li>
+              <li>
+                <a href="#">Móveis Planejados</a>
+              </li>
+            </ul>
+          </li>
+
+          <li><a href="../../Index/Projetos.html">Projetos Realizados</a></li>
+          <li>
+            <a href="../../Index/Vidraçaria/ProdutosV.html"
+              >Produtos Vidraçaria</a
+            >
+          </li>
+          <li>
+            <a href="../../Index/Marcenaria/produtosM.html"
+              >Produtos Marcenaria</a
+            >
+          </li>
+          <li><a href="../../index.html#contact-section">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="menu-lateral">
+      <ul>
+        <li>
+          <a href="../../index.html"><i class="fa-solid fa-house"></i> Home</a>
+        </li>
+        <li>
+          <a href="../../Index/SobreNós.html"
+            ><i class="fa-solid fa-circle-question"></i> Sobre Nós</a
+          >
+        </li>
+        <li>
+          <a href="#" class="sub-btn">
+            <i class="fa-solid fa-gears"></i> Serviços
+            <i class="fa-solid fa-chevron-down dropdown"></i>
+          </a>
+          <ul class="sub-menu">
+            <li>
+              <a href="../../Index/Vidraçaria/ProdutosV.html"
+                >Vidros e Esquadrias</a
+              >
+            </li>
+            <li>
+              <a href="#ServicesM">Móveis Planejados</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="../../Index/Projetos.html"
+            ><i class="fa-solid fa-file-lines"></i> Projetos Realizados</a
+          >
+        </li>
+        <li>
+          <a href="../../Index/Vidraçaria/ProdutosV.html"
+            ><i class="fa-solid fa-window-maximize"></i> Produtos Vidraçaria</a
+          >
+        </li>
+        <li>
+          <a href="../../Index/Marcenaria/produtosM.html"
+            ><i class="fa-solid fa-hammer"></i> Produtos Marcenaria</a
+          >
+        </li>
+        <li>
+          <a href="../../index.html#contact-section"
+            ><i class="fa-solid fa-phone"></i> Contato</a
+          >
+        </li>
+      </ul>
+    </nav>
+    <!--FIM MENU-->
+
+    <!--SERVIÇOS MARCENARIA-->
+    <section id="banner" class="produtos-section">
+      <div><h1 id="title-services" class="title1">Nossos Serviços</h1></div>
+      <hr class="linha-ouro" id="gold-line1" />
+
+      <div class="img-projetos">
+        <img
+          src="../../img/serviços/marcenaria/wood.svg"
+          alt="Serviços Marcenaria"
+          id="img1"
+        />
+      </div>
+
+      <p class="sub-title" id="pg1">
+        Serviços de marcenaria feitos para transformar seu lar em um espaço mais
+        confortável e acolhedor.
+      </p>
+
+      <!-- CONTAINER DE SERVIÇOS -->
+      <div class="produtos-container">
+        <!--SERVIÇO 1-->
+        <div class="swiper-slide">
+          <div class="produto-card" id="card1">
+            <img
+              src="../../img/serviços/marcenaria/DesingM.png"
+              alt="Projetos Personalizados"
+              class="produto-img"
+              id="card-img1"
+            />
+            <div class="produto-texto">
+              <h3 id="title-card1">
+                Projeto e design personalizado do ambiente
+              </h3>
+              <p id="pg-card1">
+                Criamos projetos personalizados, transformando ideias em
+                ambientes funcionais e elegantes.
+              </p>
+              <button class="animated-button">
+                <span
+                  ><a
+                    href="../../Itens serviço Marcenaria/projeto-design/index.html"
+                    style="color: white"
+                    >Ver Produto</a
+                  ></span
+                >
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!--SERVIÇO 2-->
+        <div class="swiper-slide" id="card1">
+          <div class="produto-card">
+            <img
+              src="../../img/serviços/marcenaria/reparo1.png"
+              alt="Reparo de Móveis"
+              class="produto-img"
+              id="card-img1"
+            />
+            <div class="produto-texto">
+              <h3 id="title-card1">Manutenção, ajustes e reformas de móveis</h3>
+              <p id="pg-card1">
+                Mantemos seus móveis funcionais e bonitos, com ajustes, reparos
+                e reformas sob medida.
+              </p>
+              <button class="animated-button">
+                <span
+                  ><a
+                    href="../../Itens serviço Marcenaria/manutencao-ajustes/index.html"
+                    style="color: white"
+                    >Ver Produto</a
+                  ></span
+                >
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!--SERVIÇO 3-->
+        <div class="swiper-slide" id="card1">
+          <div class="produto-card">
+            <img
+              src="../../img/serviços/marcenaria/FabricaçãoMarcenaria.jpeg"
+              alt="Fabricação de móveis sob medida"
+              class="produto-img"
+              id="card-img1"
+            />
+            <div class="produto-texto">
+              <h3 id="title-card1">
+                Fabricação sob medida em madeira maciça ou MDF premium
+              </h3>
+              <p id="pg-card1">
+                Produzimos móveis sob medida em madeira maciça ou MDF premium,
+                unindo design exclusivo e alta durabilidade.
+              </p>
+              <button class="animated-button">
+                <span
+                  ><a
+                    href="../../Itens serviço Marcenaria/fabricacao-sob-medida/index.html"
+                    style="color: white"
+                    >Ver Produto</a
+                  ></span
+                >
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!--SERVIÇO 4-->
+        <div class="swiper-slide" id="card1">
+          <div class="produto-card">
+            <img
+              src="../../img/serviços/marcenaria/MontagemMarcenaria.jpeg"
+              alt="Montagem e desmontagem"
+              class="produto-img"
+              id="card-img1"
+            />
+            <div class="produto-texto">
+              <h3 id="title-card1">
+                Montagem e desmontagem de móveis planejados
+              </h3>
+              <p id="pg-card1">
+                Realizamos montagem e desmontagem de móveis planejados com
+                segurança, agilidade e acabamento impecável.
+              </p>
+              <button class="animated-button">
+                <span
+                  ><a
+                    href="../../Itens serviço Marcenaria/montagem-desmontagem/index.html"
+                    style="color: white"
+                    >Ver Produto</a
+                  ></span
+                >
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--FIM SERVIÇOS MARCENARIA-->
+
+    <footer class="footer">
+      <div class="container2">
+        <div class="footer-grid">
+          <!-- Sobre nós -->
+          <div>
+            <h2 class="footer-logo">Grupo Alfa</h2>
+            <p class="footer-text">
+              Seu único destino para produtos de qualidade e serviço
+              excepcional.
+            </p>
+          </div>
+
+          <!-- Links Rápidos -->
+          <div>
+            <h3 class="footer-title">Links Rápidos</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="../../index.html">
+                  <i class="fa-solid fa-house"></i> Home</a
+                >
+              </li>
+              <li>
+                <a href="../../Index/SobreNós.html">
+                  <i class="fa-solid fa-circle-question"></i> Sobre Nós</a
+                >
+              </li>
+              <li>
+                <a href="../Vidraçaria/ServiçosV.html"
+                  ><i class="fa-solid fa-gears"></i> Serviços Vidraçaria</a
+                >
+              </li>
+              <li>
+                <a href="#ServicesM"
+                  ><i class="fa-solid fa-gears"></i> Serviços Marcenaria</a
+                >
+              </li>
+              <li>
+                <a href="../../Index/Projetos.html">
+                  <i class="fa-solid fa-file-lines"></i> Projetos Realizados</a
+                >
+              </li>
+              <li>
+                <a href="../Index/Vidraçaria/produtosV.html"
+                  ><i class="fa-solid fa-window-maximize"></i> Produtos
+                  Vidraçaria</a
+                >
+              </li>
+              <li>
+                <a href="../Index/Marcenaria/produtosM.html"
+                  ><i class="fa-solid fa-hammer"></i> Produtos Marcenaria</a
+                >
+              </li>
+              <li>
+                <a href="../../index.html#contact-section"
+                  ><i class="fa-solid fa-phone"></i> Contato</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- informações de contato -->
+          <div>
+            <h3 class="footer-title">informações de contato</h3>
+            <div class="footer-contact">
+              <p><span>📞</span> +55 (66) 99622-5338</p>
+              <p><span>✉️</span> grupoalfamoveisplanejados@gmail.com</p>
+              <p>
+                <span>📍</span>
+                <a
+                  href="https://maps.app.goo.gl/xADQ1pWmnLHnLgTm9"
+                  target="_blank"
+                  rel="external"
+                  >R. dos Oitis, 234 - St. Industrial, Guarantã do Norte - MT,
+                  78520-000</a
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- Redes Sociais -->
+          <div>
+            <h3 class="footer-title">Redes Sociais</h3>
+            <div class="footer-socials">
+              <a
+                href="https://www.instagram.com/grupoalfa_oficiall/"
+                aria-label="Instagram"
+                target="_blank"
+                rel="external"
+                >📸</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="footer-bottom">
+          <p>
+            © 2025 Grupo Alfa — Todos os direitos reservados | Desenvolvido por
+            Davi Mancuso
+          </p>
+          <div class="footer-bottom-links">
+            <a href="index/privacidade.html" target="_blank"
+              >política de privacidade</a
+            >
+            <a href="Index/LeiServiços.html">Termos de Serviço</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botão flutuante WhatsApp -->
+    <a
+      href="https://api.whatsapp.com/send/?phone=5566996225338&text=Ol%C3%A1%21+Precisando+de+solu%C3%A7%C3%B5es+em+vidro+ou+m%C3%B3veis+planejados%3F+Estamos+aqui+para+atender+voc%C3%AA+com+qualidade+e+sofistica%C3%A7%C3%A3o%21&type=phone_number&app_absent=0"
+      class="whatsapp-button"
+      target="_blank"
+      aria-label="Converse pelo WhatsApp"
+    >
+      <img
+        src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg"
+        alt="WhatsApp"
+      />
+    </a>
+    <!--SCRIPTS-->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="../../assets-ServiçosM/scripts/scriptsSM.js"></script>
+    <script src="../../assets-ServiçosM/scripts/animation.js"></script>
+  </body>
+</html>

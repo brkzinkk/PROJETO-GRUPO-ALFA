@@ -1,0 +1,1018 @@
+@charset "UTF-8";
+
+/* ===========================
+   VARIÁVEIS E FONTES
+=========================== */
+:root {
+  --font-principal: 'Montserrat', sans-serif;
+  --font-secundaria: 'DM Sans', sans-serif;
+}
+
+/* ===========================
+   BASE GERAL
+=========================== */
+body {
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   ELEMENTOS PRINCIPAIS
+=========================== */
+.burger {
+  width: 36px;
+  height: 36px;
+  margin-right: 8px;
+}
+
+.produto-card2 {
+  width: 275px;
+}
+
+/* ===========================
+   📱 320px – 359px (Celulares pequenos)
+=========================== */
+@media screen and (min-width: 320px) and (max-width: 359px) {
+  .menu-header {
+    display: none !important;
+  }
+
+  .burger {
+    width: 36px;
+    height: 36px;
+    margin-right: 8px;
+  }
+
+  .slide-content {
+    width: 325px;
+  }
+
+  .mySwiper1 {
+    width: 320px !important;
+    margin: 0 auto !important;
+  }
+
+  .swiper-horizontal > .swiper-pagination-bullets {
+    width: 325px;
+  }
+
+  #title-servicesOwner {
+    font-size: 2.2rem;
+  }
+
+  #title-services {
+    font-size: 1.8rem;
+  }
+
+  .Textservices {
+    font-size: 13px;
+  }
+
+  .produto-card {
+    width: 260px;
+  }
+
+  .card {
+    width: 89%;
+    max-width: 342px;
+    padding: 14px;
+  }
+
+  .topo {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .card-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .image img {
+    width: 80%;
+  }
+
+  .client-content,
+  .colorful-form {
+    width: 280px;
+    max-width: 280px;
+  }
+}
+
+/* ===========================
+   📱 360px – 389px (Celulares médios)
+=========================== */
+@media screen and (min-width: 360px) and (max-width: 389px) {
+  .menu-header {
+    display: none !important;
+  }
+
+  #title-services {
+    font-size: 1.9rem;
+  }
+
+  .Textservices {
+    font-size: 14px;
+  }
+
+  .card {
+    width: 330px;
+  }
+
+  .card-content p {
+    margin: -7px;
+    margin-top: 5px;
+  }
+
+  .client-content {
+    width: 328px;
+  }
+}
+
+/* ===========================
+   📱 até 480px (Celulares grandes)
+=========================== */
+@media screen and (max-width: 480px) {
+  .menu-header {
+    display: none !important;
+  }
+
+  .swiper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .slide-content {
+    padding: 0 !important;
+    background-position: center;
+    background-size: cover;
+  }
+}
+
+/* ===========================
+   💻 540px – 768px (Tablets pequenos)
+=========================== */
+@media screen and (min-width: 540px) and (max-width: 768px) {
+  .menu-header {
+    display: none !important;
+  }
+
+  .burger {
+    width: 40px;
+    height: 40px;
+    margin-right: 12px;
+  }
+}
+
+/* ===========================
+   💻 769px+ (Desktop: esconder menu)
+=========================== */
+@media screen and (min-width: 769px) {
+  .burger {
+    display: none;
+  }
+}
+
+/* ===========================
+   💻 481px – 1024px (Tablets e iPads)
+=========================== */
+@media screen and (min-width: 481px) and (max-width: 1024px) {
+  /* ===========================
+   HEADER GERAL
+=========================== */
+  .header {
+    width: 100%;
+    background-color: var(--color-Ouro);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  /* ===========================
+   LOGO
+=========================== */
+  .logo img {
+    height: 48px;
+    object-fit: contain;
+  }
+
+  /* ====== MENU DESKTOP ====== */
+
+  header {
+    padding-right: 155px;
+  }
+  .menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent; /* tira cor para usar do header */
+  }
+
+  .menu-header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-left: 57px;
+    padding: 0;
+  }
+
+  .menu-header ul li {
+    position: relative;
+  }
+
+  .menu-header ul li a {
+    font-family: var(--font-pequena);
+    color: var(--color-Branco);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  .menu-header ul li a:hover {
+    color: #fff7cc;
+  }
+
+  /* ====== SUBMENU (dropdown) ====== */
+  .menu-header ul li .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%; /* alinha exatamente abaixo do item */
+    left: 0;
+    background-color: var(--color-Ouro);
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    min-width: 220px;
+    z-index: 999;
+  }
+
+  .menu-header ul li .dropdown-menu li {
+    width: 100%;
+  }
+
+  .menu-header ul li .dropdown-menu li a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--color-Branco);
+    font-size: 15px;
+    transition: background 0.3s;
+  }
+
+  .menu-header ul li .dropdown-menu li a:hover {
+    background-color: #1c1c1c28;
+  }
+
+  /* ====== MOSTRAR AO PASSAR O MOUSE ====== */
+  .menu-header ul li.dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  /* ====== ÍCONE DE SETA ====== */
+  .menu-header ul li.dropdown > a::after {
+    content: ' ▼';
+    font-size: 10px;
+    margin-left: 6px;
+    transition: transform 0.3s;
+  }
+
+  .menu-header ul li.dropdown:hover > a::after {
+    transform: rotate(180deg);
+  }
+
+  header {
+    top: -1px;
+  }
+
+  .text-box {
+    width: min(500px, 80%);
+  }
+
+  .text-box h2 {
+    font-size: 2.5rem;
+  }
+
+  .text-box p {
+    font-size: 1.5rem;
+  }
+
+  /* Títulos e divisórias */
+  #title-servicesOwner,
+  #title-services {
+    font-size: 3.5rem;
+  }
+
+  .linha-ouro,
+  .linha-ouroSolo {
+    border-top: 3.5px solid var(--color-Ouro);
+    width: 250px;
+  }
+
+  .Textservices {
+    font-size: 22px;
+    padding-left: 20px;
+  }
+
+  /* Estrutura geral */
+  .container {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .swiper {
+    width: 100%;
+    max-width: 92vw;
+    margin: 0 auto;
+  }
+
+  .card {
+    width: 590px;
+  }
+
+  .card-content h3,
+  .baixo h3 {
+    font-size: 28px;
+  }
+
+  .card-content p,
+  .baixo p {
+    font-size: 22px;
+  }
+
+  .card-img {
+    width: 190px;
+    height: 176px;
+  }
+
+  .button-services,
+  .animated-button,
+  .animated-buttonOwner {
+    font-size: 25px;
+    padding: 12px 28px;
+  }
+
+  .produto-card2 {
+    width: 440px;
+  }
+
+  .produto-card2 h3 {
+    font-size: 28px;
+  }
+
+  .produto-card2 p {
+    font-size: 1.3rem;
+  }
+
+  .global-container,
+  .client-content {
+    width: 550px;
+  }
+
+  .testimonial-quote {
+    font-size: 22px;
+  }
+
+  .author-avatar img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .author-info h3 {
+    font-size: 17px;
+  }
+
+  .author-info p {
+    font-size: 13px;
+  }
+
+  /* Formulário */
+  .colorful-form {
+    max-width: 640px;
+    padding: 30px;
+    margin: 100px auto 120px;
+    background-color: white;
+    border-radius: 12px;
+  }
+
+  .colorful-form .form-label {
+    font-size: 1.05rem;
+  }
+
+  .colorful-form .form-input {
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  .colorful-form textarea.form-input {
+    height: 160px;
+  }
+
+  .colorful-form .form-button {
+    padding: 14px;
+    font-size: 1.05rem;
+  }
+
+  /* Título maior */
+  #title-services {
+    font-size: 4rem;
+  }
+
+  .Textservices {
+    font-size: 24px;
+    max-width: 780px;
+    margin: 20px auto 60px;
+  }
+
+  /* Imagens internas */
+  .global-container .image img,
+  .global-container img {
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+}
+
+/* ===========================
+   💻 700px – 1024px (Centralizar Swiper)
+=========================== */
+@media screen and (min-width: 700px) and (max-width: 1024px) {
+  .mySwiper1,
+  .swiper {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+}
+
+/* ===========================
+   🖥️ 1025px+ (Desktop grande)
+===========================  */
+@media screen and (min-width: 1025px) {
+  /* ===========================
+   HEADER GERAL
+=========================== */
+  .header {
+    width: 100%;
+    background-color: var(--color-Ouro);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  /* ===========================
+   LOGO
+=========================== */
+  .logo img {
+    height: 48px;
+    object-fit: contain;
+  }
+
+  /* ====== MENU DESKTOP ====== */
+
+  header {
+    padding-right: 155px;
+    top: -2px;
+  }
+  .menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent; /* tira cor para usar do header */
+  }
+
+  .menu-header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu-header ul li {
+    position: relative;
+  }
+
+  .menu-header ul li a {
+    font-family: var(--font-pequena);
+    color: var(--color-Branco);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  .menu-header ul li a:hover {
+    color: #fff7cc;
+  }
+
+  /* ====== SUBMENU (dropdown) ====== */
+  .menu-header ul li .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%; /* alinha exatamente abaixo do item */
+    left: 0;
+    background-color: var(--color-Ouro);
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    min-width: 220px;
+    z-index: 999;
+  }
+
+  .menu-header ul li .dropdown-menu li {
+    width: 100%;
+  }
+
+  .menu-header ul li .dropdown-menu li a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--color-Branco);
+    font-size: 15px;
+    transition: background 0.3s;
+  }
+
+  .menu-header ul li .dropdown-menu li a:hover {
+    background-color: #1c1c1c28;
+  }
+
+  /* ====== MOSTRAR AO PASSAR O MOUSE ====== */
+  .menu-header ul li.dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  /* ====== ÍCONE DE SETA ====== */
+  .menu-header ul li.dropdown > a::after {
+    content: ' ▼';
+    font-size: 10px;
+    margin-left: 6px;
+    transition: transform 0.3s;
+  }
+
+  .menu-header ul li.dropdown:hover > a::after {
+    transform: rotate(180deg);
+  }
+
+  .animated-buttonOwner {
+    font-size: 17px;
+  }
+  #title-servicesOwner {
+    font-size: 3.5rem;
+  }
+
+  #title-services {
+    font-size: 3.5rem;
+  }
+
+  .Textservices {
+    font-size: 17px;
+  }
+
+  .linha-ouro,
+  .linha-ouroSolo {
+    border-top: 3.5px solid var(--color-Ouro);
+    width: 250px;
+  }
+
+  .swiper {
+    max-width: 1840px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .slide-content {
+    aspect-ratio: 16/7;
+    max-height: 640px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .text-box h2 {
+    font-size: 3.5rem;
+    max-width: 900px;
+  }
+
+  .fundo {
+    width: 600px;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(4px);
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  /* Container limitando largura e centralizando */
+  .banner {
+    max-width: 1200px; /* limite do conteúdo */
+    margin: 0 auto;
+    padding: 40px 20px;
+    overflow: hidden; /* previne vazamento lateral */
+  }
+
+  /* Envolve o Swiper para controlar overflow */
+  .swiper-container-wrapper {
+    overflow: hidden; /* garante que slides não vazem */
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Faz o swiper-wrapper usar largura automática */
+  .mySwiper2 .swiper-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    width: auto !important;
+  }
+
+  /* Cada slide ocupa 1/3 do espaço */
+  .mySwiper2 .swiper-slide {
+    flex: 0 0 calc(33.333% - 13.33px); /* 3 slides visíveis */
+    max-width: 350px;
+    box-sizing: border-box;
+  }
+
+  /* Mantém o card dentro do slide */
+  .produto-card {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .card {
+    width: 650px;
+  }
+  .card-img {
+    width: 317px;
+    height: 147px;
+  }
+
+  .card-content h3,
+  .baixo h3 {
+    font-size: 25px;
+  }
+
+  .card-content p,
+  .baixo p {
+    font-size: 18px;
+  }
+
+  .animated-button {
+    font-size: 17px;
+  }
+  .animated-button:hover span:last-child {
+    width: 145px;
+    height: 145px;
+  }
+
+  .button-services:hover span:last-child {
+    width: 145px;
+    height: 145px;
+  }
+
+  .button-services {
+    font-size: 17px;
+  }
+
+  .client-content {
+    width: 600px;
+  }
+
+  .testimonial-quote {
+    font-size: 17px;
+  }
+
+  .author-avatar img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .author-info h3 {
+    font-size: 15px;
+  }
+
+  .global-container {
+    width: 520px;
+    height: 684px;
+  }
+
+  .container {
+    grid-template-columns: repeat(2, 180px);
+    gap: 60px;
+    row-gap: 30px;
+    justify-items: center;
+  }
+
+  .image img {
+    width: 203px;
+    height: 163px;
+  }
+
+  .colorful-form {
+    max-width: 417px;
+    padding: 33px;
+  }
+}
+
+/* ===========================
+   🖥️ 1366px+ (Monitores grandes)
+=========================== */
+@media screen and (min-width: 1366px) {
+  .animated-buttonOwner {
+    font-size: 17px;
+  }
+  .animated-buttonOwner:hover span:last-child {
+    width: 145px;
+    height: 145px;
+  }
+
+  #title-servicesOwner {
+    font-size: 3.5rem;
+  }
+
+  #title-services {
+    font-size: 3.5rem;
+  }
+
+  .Textservices {
+    font-size: 17px;
+  }
+
+  .linha-ouro,
+  .linha-ouroSolo {
+    border-top: 3.5px solid var(--color-Ouro);
+    width: 250px;
+  }
+
+  .swiper {
+    max-width: 1840px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .slide-content {
+    aspect-ratio: 16/7;
+    max-height: 640px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .text-box h2 {
+    font-size: 3.5rem;
+    max-width: 900px;
+  }
+
+  /* ===========================
+   HEADER GERAL
+=========================== */
+  .header {
+    width: 100%;
+    background-color: var(--color-Ouro);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  /* ===========================
+   LOGO
+=========================== */
+  .logo img {
+    height: 48px;
+    object-fit: contain;
+  }
+
+  /* ====== MENU DESKTOP ====== */
+
+  header {
+    padding-right: 155px;
+  }
+  .menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent; /* tira cor para usar do header */
+  }
+
+  .menu-header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu-header ul li {
+    position: relative;
+  }
+
+  .menu-header ul li a {
+    font-family: var(--font-pequena);
+    color: var(--color-Branco);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  .menu-header ul li a:hover {
+    color: #fff7cc;
+  }
+
+  /* ====== SUBMENU (dropdown) ====== */
+  .menu-header ul li .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%; /* alinha exatamente abaixo do item */
+    left: 0;
+    background-color: var(--color-Ouro);
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    min-width: 220px;
+    z-index: 999;
+  }
+
+  .menu-header ul li .dropdown-menu li {
+    width: 100%;
+  }
+
+  .menu-header ul li .dropdown-menu li a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--color-Branco);
+    font-size: 15px;
+    transition: background 0.3s;
+  }
+
+  .menu-header ul li .dropdown-menu li a:hover {
+    background-color: #1c1c1c28;
+  }
+
+  /* ====== MOSTRAR AO PASSAR O MOUSE ====== */
+  .menu-header ul li.dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  /* ====== ÍCONE DE SETA ====== */
+  .menu-header ul li.dropdown > a::after {
+    content: ' ▼';
+    font-size: 10px;
+    margin-left: 6px;
+    transition: transform 0.3s;
+  }
+
+  .menu-header ul li.dropdown:hover > a::after {
+    transform: rotate(180deg);
+  }
+
+  .fundo {
+    width: 600px;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(4px);
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  /* Container limitando largura e centralizando */
+  .banner {
+    max-width: 1200px; /* limite do conteúdo */
+    margin: 0 auto;
+    padding: 40px 20px;
+    overflow: hidden; /* previne vazamento lateral */
+  }
+
+  /* Envolve o Swiper para controlar overflow */
+  .swiper-container-wrapper {
+    overflow: hidden; /* garante que slides não vazem */
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Faz o swiper-wrapper usar largura automática */
+  .mySwiper2 .swiper-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    width: auto !important;
+  }
+
+  /* Cada slide ocupa 1/3 do espaço */
+  .mySwiper2 .swiper-slide {
+    flex: 0 0 calc(33.333% - 13.33px); /* 3 slides visíveis */
+    max-width: 350px;
+    box-sizing: border-box;
+  }
+
+  /* Mantém o card dentro do slide */
+  .produto-card {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .card {
+    width: 650px;
+  }
+  .card-img {
+    width: 317px;
+    height: 147px;
+  }
+
+  .card-content h3,
+  .baixo h3 {
+    font-size: 25px;
+  }
+
+  .card-content p,
+  .baixo p {
+    font-size: 18px;
+  }
+
+  .animated-button {
+    font-size: 17px;
+  }
+  .animated-button:hover span:last-child {
+    width: 155px;
+    height: 145px;
+  }
+
+  .button-services:hover span:last-child {
+    width: 155px;
+    height: 145px;
+  }
+
+  .button-services {
+    font-size: 17px;
+  }
+
+  .client-content {
+    width: 600px;
+  }
+
+  .testimonial-quote {
+    font-size: 17px;
+  }
+
+  .author-avatar img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .author-info h3 {
+    font-size: 15px;
+  }
+
+  .global-container {
+    width: 520px;
+    height: 684px;
+  }
+
+  .container {
+    grid-template-columns: repeat(2, 180px);
+    gap: 60px;
+    row-gap: 30px;
+    justify-items: center;
+  }
+
+  .image img {
+    width: 203px;
+    height: 163px;
+  }
+
+  .colorful-form {
+    max-width: 417px;
+    padding: 33px;
+  }
+}

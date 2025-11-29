@@ -1,0 +1,167 @@
+/* ===========================
+   🎯 HEADER GERAL (MOBILE FIRST)
+=========================== */
+
+/* MENU MOBILE */
+.menu-header {
+  display: none;
+}
+
+/* Ajustes específicos para telas pequenas */
+@media (min-width: 360px) and (max-width: 389px) {
+  .burger {
+    width: 36px;
+    height: 36px;
+    margin-right: 8px;
+  }
+  header img {
+    margin-left: -135px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  header {
+    top: -1px;
+  }
+  #title-services {
+    font-size: 3rem;
+  }
+  .sub-title {
+    font-size: 2.2rem;
+  }
+  .linha-preta {
+    border-top: 3.5px solid var(--color-preto-profundo);
+    width: 170px;
+  }
+  .texts-paragraph {
+    font-size: 22px;
+  }
+}
+
+/* ===========================
+   💻 ESTILO DESKTOP
+=========================== */
+@media (min-width: 992px) {
+  #banner {
+    max-width: 1200px; /* limite do conteúdo */
+    margin: 0 auto;
+    padding: 40px 20px;
+    overflow: hidden; /* previne vazamento lateral */
+  }
+
+  #title-services {
+    font-size: 3.5rem;
+  }
+
+  .sub-title {
+    font-size: 2.2rem;
+  }
+
+  .texts-paragraph {
+    font-size: 17px;
+  }
+
+  .linha-ouro,
+  .linha-ouroSolo {
+    border-top: 3.5px solid var(--color-Ouro);
+    width: 250px;
+  }
+
+  /* remove o hambúrguer */
+  .burger-icon {
+    display: none;
+  }
+
+  header {
+    padding: 0 40px;
+  }
+
+  /* MENU PRINCIPAL */
+  .menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent;
+  }
+
+  .menu-header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu-header li {
+    position: relative;
+  }
+
+  .menu-header a {
+    font-family: var(--font-pequena);
+    color: var(--color-Branco);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  .menu-header a:hover {
+    color: #fff7cc;
+  }
+
+  /* DROPDOWN */
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--color-Ouro);
+    list-style: none;
+    padding: 8px 0;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    min-width: 220px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .dropdown-menu a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--color-Branco);
+    font-size: 15px;
+    transition: background 0.3s;
+  }
+
+  .dropdown-menu a:hover {
+    background-color: #1c1c1c28;
+  }
+
+  /* seta ▼ */
+  .dropdown > a::after {
+    content: ' ▼';
+    font-size: 10px;
+    margin-left: 6px;
+    transition: transform 0.3s;
+  }
+
+  .dropdown:hover > a::after {
+    transform: rotate(180deg);
+  }
+
+  #img1 {
+    display: block;
+    margin: 0 auto; /* centraliza horizontalmente */
+    width: 50%; /* mantém metade do tamanho da área */
+    max-width: 600px; /* limite máximo */
+    height: auto;
+  }
+}

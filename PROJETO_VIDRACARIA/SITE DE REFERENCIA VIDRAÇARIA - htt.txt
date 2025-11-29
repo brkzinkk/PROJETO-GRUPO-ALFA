@@ -1,0 +1,25 @@
+SITE DE REFERENCIA VIDRAÇARIA - https://mividros.com.br/
+
+SITE DO EFEITO DE ROLAGEM - https://prismic.io/blog/css-scroll-effects // Ou usar scroll JavaScript
+
+FONTES QUE SERÃO USADAS:  
+1. Montserrat (para títulos e chamadas de destaque)
+🔗 https://fonts.google.com/specimen/Montserrat
+
+2. DM Sans (para textos corridos e navegação)
+🔗 https://fonts.google.com/specimen/DM+Sans	
+
+CORES PARA USAR:
+
+Ouro metálico: #C8A951
+
+Branco: #FFFFFF
+
+Preto profundo: #1C1C1C
+
+Cinza claro: #EDEDED
+
+Roxo suave (Instagram outline): #833AB4 (opcional)
+
+BOTÕES DE ACESSO MUITO LEGAIS PARA COLOCAR NO SITE:
+https://uiverse.io/tooltips

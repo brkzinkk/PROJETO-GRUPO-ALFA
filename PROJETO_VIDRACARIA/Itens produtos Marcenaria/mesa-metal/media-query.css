@@ -1,0 +1,260 @@
+/* ===========================
+   💻 MOBILE FIRST (320px - 480px)
+=========================== */
+@media screen and (max-width: 480px) {
+  /* MENU */
+  .menu-header {
+    display: none !important;
+  }
+  .burger-icon {
+    display: flex;
+  }
+
+  /* GRID E CARDS */
+  .produtos-container {
+    grid-template-columns: 1fr;
+  }
+
+  .produto-card,
+  .produto-card2 {
+    margin: 45px auto;
+    width: 275px;
+  }
+
+  .slide-content {
+    width: 325px;
+  }
+
+  .mySwiper1 {
+    width: 320px !important;
+    margin: 0 auto !important;
+  }
+
+  .swiper-horizontal > .swiper-pagination-bullets {
+    width: 325px;
+  }
+
+  #title-servicesOwner,
+  #title-services {
+    font-size: 2.2rem;
+    padding-left: 2px;
+  }
+
+  .Textservices {
+    font-size: 15px;
+  }
+
+  .card {
+    width: 89%;
+    max-width: 342px;
+    padding: 14px;
+  }
+
+  .topo {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .card-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .image img {
+    width: 80%;
+  }
+
+  .client-content {
+    width: 280px;
+  }
+
+  .colorful-form {
+    max-width: 280px;
+  }
+}
+
+/* ===========================
+   💻 TABLET (481px - 1023px)
+=========================== */
+@media screen and (min-width: 481px) and (max-width: 1023px) {
+  #title-services {
+    font-size: 4rem;
+  }
+
+  .sub-title {
+    font-size: 2rem;
+    line-height: 1.4;
+  }
+
+  .linha-ouro {
+    border-top: 4.5px solid var(--color-Ouro);
+    width: 250px;
+  }
+
+  .texts-paragraph {
+    font-size: 22px;
+  }
+
+  header {
+    top: -1px;
+  }
+
+  .produtos-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 60px;
+  }
+
+  .produto-card {
+    margin: 0 auto;
+  }
+
+  .img-projetos img {
+    width: 70%;
+  }
+
+  /* MENU */
+  .menu-header {
+    display: none !important;
+  }
+
+  .burger-icon {
+    display: flex;
+  }
+}
+
+/* ===========================
+   💻 DESKTOP (1024px+)
+=========================== */
+@media screen and (min-width: 1024px) {
+  #banner {
+    max-width: 1200px; /* limite do conteúdo */
+    margin: 0 auto;
+    padding: 40px 20px;
+    overflow: hidden; /* previne vazamento lateral */
+  }
+
+  #title-services {
+    font-size: 3.4rem;
+  }
+
+  .sub-title {
+    font-size: 1.5rem;
+    line-height: 1.5;
+  }
+
+  .texts-paragraph {
+    font-size: 17px;
+  }
+
+  .linha-ouro,
+  .linha-ouroSolo {
+    border-top: 3.5px solid var(--color-Ouro);
+    width: 400px;
+  }
+
+  .img-projetos img {
+    width: 600px;
+  }
+
+  header {
+    padding: 0 40px;
+  }
+
+  .produtos-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    row-gap: 0px;
+  }
+
+  .container {
+    max-width: 390px;
+  }
+
+  /* MENU */
+  .menu-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent;
+  }
+
+  .burger-icon {
+    display: none !important;
+  }
+
+  .menu-header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu-header li {
+    position: relative;
+  }
+
+  .menu-header a {
+    font-family: var(--font-pequena);
+    color: var(--color-Branco);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  .menu-header a:hover {
+    color: #fff7cc;
+  }
+
+  /* DROPDOWN */
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--color-Ouro);
+    list-style: none;
+    padding: 8px 0;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    min-width: 220px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .dropdown-menu a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--color-Branco);
+    font-size: 15px;
+    transition: background 0.3s;
+  }
+
+  .dropdown-menu a:hover {
+    background-color: #1c1c1c28;
+  }
+
+  .dropdown > a::after {
+    content: ' ▼';
+    font-size: 10px;
+    margin-left: 6px;
+    transition: transform 0.3s;
+  }
+
+  .dropdown:hover > a::after {
+    transform: rotate(180deg);
+  }
+}

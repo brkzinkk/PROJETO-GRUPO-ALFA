@@ -1,0 +1,1217 @@
+@charset "UTF-8";
+
+/******************** Fontes usadas */
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Poppins:wght@600;700&display=swap');
+
+:root {
+  --font-grande: 'Cabin', sans-serif; /* Títulos objetivos */
+  --font-pequena: 'Source Sans Pro', sans-serif; /* Textos muito legíveis */
+  --font-botao: 'Ubuntu', sans-serif; /* Botões amigáveis */
+  --color-Ouro: #c8a951; /* Cor principal */
+  --color-Branco: #ffffff;
+  --color-preto-profundo: #1c1c1ca6;
+  --color-white: #f6f6f6;
+  --color-cinza-claro: #ededed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cinza-claro);
+}
+
+/* ================= TITULO E SUBTITULO, LINHAS, SUB-PARAGRAFOS TITTLE ================= */
+
+.sub-title {
+  margin-left: 15px;
+  margin-bottom: 55px;
+  color: rgba(0, 0, 0, 0.808);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+#title-services {
+  margin-left: 1rem;
+  margin-top: 7rem;
+  margin-bottom: 10px;
+  color: var(--color-Ouro);
+  font-weight: 700;
+  font-size: 2.4rem;
+}
+#title-servicesOwner {
+  margin-left: 1rem;
+  margin-top: 3rem;
+  margin-bottom: 10px;
+  color: var(--color-Ouro);
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-grande);
+}
+
+p,
+span {
+  font-family: var(--font-pequena);
+}
+
+.linha-ouro {
+  border: none;
+  border-top: 2.5px solid var(--color-Ouro);
+  width: 140px;
+  margin: 0 0 14px 18px;
+  border-radius: 2px;
+}
+
+.linha-ouroSolo {
+  border: none;
+  border-top: 2.5px solid var(--color-Ouro);
+  width: 140px;
+  margin: 0 0 60px 18px;
+  border-radius: 2px;
+}
+
+.Textservices {
+  font-family: var(--font-pequena);
+  margin: 15px 10px 55px 16px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+/* ================= LOGO================= */
+
+header {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  background-color: var(--color-Ouro);
+  height: 66px;
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+}
+
+header.hide {
+  transform: translateY(-104%);
+}
+
+header img {
+  width: 50px;
+  height: 50px;
+  margin-left: 10px;
+  margin-top: 8px;
+}
+
+/* ================= HAMBUGER MENU ================= */
+.burger {
+  position: relative;
+  margin-left: auto;
+  z-index: 1;
+  font-size: 24px;
+  padding: 6px 8px;
+  border-radius: 5px;
+
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  cursor: pointer;
+  transition: 300ms;
+}
+
+.menu-lateral.ativo {
+  left: 0;
+}
+
+.burger input[type='checkbox'] {
+  appearance: none;
+  transition: 300ms;
+}
+
+.burger::before,
+.burger::after {
+  content: '';
+  transition: 300ms;
+  transform-origin: center center;
+}
+
+.burger::before {
+  transform: translateY(8px);
+}
+.burger::after {
+  transform: translateY(-8px);
+}
+.burger .line,
+.burger::before,
+.burger::after {
+  width: 25px;
+  height: 2.1px;
+  display: block;
+  background-color: white;
+  border-radius: 5px;
+  position: absolute;
+}
+
+.burger .line:checked {
+  width: 0;
+  transition-delay: 100ms;
+}
+.burger:has(.line:checked)::before {
+  animation: animation1 400ms ease-out 0s 1 both;
+}
+.burger:has(.line:checked)::after {
+  animation: animation2 400ms ease-out 0s 1 both;
+}
+
+.burger:hover {
+  background: #aeaeae;
+  border-radius: 50%;
+}
+
+.burger:hover .line,
+.burger:hover::before,
+.burger:hover::after {
+  background: #e8e8e8;
+}
+
+.burger:active {
+  scale: 0.95;
+}
+@keyframes animation1 {
+  0% {
+    transform: translateY(8px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(45deg);
+  }
+}
+@keyframes animation2 {
+  0% {
+    transform: translateY(-8px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(-45deg);
+  }
+}
+
+.menu-lateral {
+  position: fixed;
+  left: -320px;
+  top: 0;
+  width: 290px;
+  height: 100%;
+  background-color: var(--color-Ouro);
+  z-index: 1001;
+  box-shadow: 10px 0 20px rgba(0, 0, 0, 0.2);
+  transition: 0.5s cubic-bezier(0.42, 0, 0.58, 1);
+}
+
+.menu-lateral.ativo {
+  left: 0;
+}
+
+.menu-lateral ul {
+  padding-top: 0;
+  margin-top: 20px;
+}
+
+.menu-lateral ul li {
+  padding: 20px 30px;
+}
+
+.menu-lateral ul li a {
+  font-family: var(--font-pequena);
+  color: var(--color-Branco);
+  display: flex;
+  font-size: 18px;
+  align-items: center;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.menu-lateral ul li a:hover {
+  font-size: 19px;
+}
+
+.menu-lateral ul li a i {
+  font-size: 24px;
+}
+
+.menu-lateral ul li:hover {
+  background-color: #1c1c1c28;
+}
+
+.menu-lateral ul li a i:hover {
+  transform: translateX(5px) rotate(5deg);
+}
+
+.sub-menu {
+  display: none;
+  padding-left: 0px;
+  margin: 0;
+}
+
+.sub-menu li {
+  padding: 8px 0;
+}
+
+.sub-menu li:hover {
+  background-color: var(--color-preto-profundo);
+  border-radius: 7px;
+}
+
+.menu-lateral li.ativo .sub-menu {
+  display: block;
+  padding-top: 1px;
+}
+
+.dropdown {
+  margin-left: auto;
+  transition: transform 0.3s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* ================= BOTÃO WHATSAPP ================= */
+
+/* Estado normal do botão */
+.whatsapp-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: pulse 1.5s infinite, fadeCycle 10s infinite; /* 👈 somamos o ciclo de sumir/voltar */
+  transition: transform 0.3s, box-shadow 0.3s, opacity 0.5s;
+}
+
+.whatsapp-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.whatsapp-button img {
+  width: 30px;
+  height: 30px;
+  filter: invert(1);
+}
+
+/* Animação de pulso */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@keyframes fadeCycle {
+  0%,
+  70% {
+    opacity: 1;
+  } /* visível */
+  80%,
+  90% {
+    opacity: 0;
+  } /* some */
+  100% {
+    opacity: 1;
+  } /* volta */
+}
+
+/* ================= SWIPER PRINCIPAL  ================= */
+
+.swiper {
+  margin: 0 auto;
+  width: 100%;
+  /* permitir que o slider cresça em telas maiores, mas respeitar a viewport */
+  max-width: min(1200px, 90vw);
+  height: auto; /* a altura será controlada pelo conteúdo (aspect-ratio do slide) */
+  overflow: hidden;
+  position: relative; /* necessário para que .swiper-pagination posicionado absolut. se refira ao swiper */
+}
+
+.swiper-wrapper {
+  /* deixar a wrapper ajustar sua altura ao conteúdo para evitar colapsos */
+  height: auto;
+  display: flex;
+}
+
+.swiper-slide {
+  width: 100%;
+  position: relative;
+}
+
+.slide-content {
+  width: 100%;
+  /* manter proporção 5:4 (400x320) e escalar com a largura */
+  aspect-ratio: 5/4;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; /* remover padding para evitar bordas claras e garantir que a imagem preencha */
+}
+
+.text-box {
+  font-family: var(--font-pequena); /* Fonte */
+  color: white;
+  text-align: center;
+  /* largura responsiva: nunca maior que 307px e ocupa até 80% da largura do slide */
+  width: min(307px, 80%);
+  padding: 12px 14px;
+  margin: 0 auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-box h2 {
+  font-family: var(--font-grande); /* Fonte */
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  max-width: 100%;
+}
+
+.text-box p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #c8a951 !important;
+}
+
+/* Paginação do Swiper - estilo base centralizado */
+.swiper-pagination {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 12px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  pointer-events: none; /* evita que capture cliques fora dos bullets */
+}
+
+.swiper-pagination .swiper-pagination-bullet {
+  pointer-events: auto; /* permitir clique nos bullets */
+}
+
+/* ================= BOTÃO ANIMADO ================== */
+
+.animated-button {
+  font-family: var(--font-botao);
+  position: relative;
+  display: inline-block;
+  padding: 10px 28px;
+  border: none;
+  font-size: 15px;
+  background-color: var(--color-Ouro);
+  border-radius: 50px;
+  font-weight: 600;
+  color: var(--color-Branco);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  margin: 15px auto 0 auto; /* centraliza dentro do card */
+}
+
+.animated-button span:first-child {
+  position: relative;
+  z-index: 1;
+}
+
+.animated-button span:last-child {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background-color: #938253;
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-button:hover {
+  box-shadow: 0 6px 12px #938253fd;
+}
+
+.animated-button:hover span:last-child {
+  width: 145px;
+  height: 140px;
+  opacity: 1;
+}
+
+.animated-button:active {
+  scale: 0.96;
+}
+
+/* ================= SEÇÃO DE PRODUTOS E SERVIÇOS ================== */
+
+.mySwiper3 {
+  overflow: hidden;
+}
+
+.produto-card {
+  width: 300px;
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  height: auto;
+  margin: auto;
+}
+
+.produto-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.produto-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.produto-author {
+  font-weight: 600;
+  color: var(--color-Ouro);
+  font-style: italic;
+}
+
+.swiper-pagination3 {
+  position: relative;
+  margin-top: 20px;
+}
+.swiper-pagination-bullet {
+  background: var(--color-Ouro);
+}
+
+.produto-img {
+  border-radius: 5px;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Garantir imagens centralizadas e responsivas em cards e slides */
+.produto-img,
+.card-img,
+.swiper-slide img,
+.gallery-item img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto; /* altura automática por padrão */
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* Se o container tiver altura fixa (ex.: cards), permitir ocupar toda a área mantendo crop centrado */
+.produto-card .produto-img,
+.mySwiper .swiper-slide img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.produto-texto {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.produto-card h3 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  color: #222;
+}
+
+.produto-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.produto-author {
+  font-weight: 600;
+  color: var(--color-Ouro);
+  font-style: italic;
+  margin-top: auto;
+}
+
+/* ================= PROJETOS REALIZADOS ================= */
+
+.card {
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  width: 360px;
+}
+
+.topo {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.card-img {
+  width: 150px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-content h3,
+.baixo h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 5px;
+}
+
+.card-content p,
+.baixo p {
+  font-family: var(--font-pequena);
+  line-height: 1.4;
+  font-size: 16px;
+  margin: 0;
+  color: #333;
+}
+
+.button-services {
+  display: block;
+  position: relative;
+  padding: 10px 28px;
+  border: none;
+  font-size: 15px;
+  background-color: var(--color-Ouro);
+  border-radius: 50px;
+  font-weight: 600;
+  color: var(--color-Branco);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  margin: 25px auto 0 auto;
+}
+
+.button-services span:first-child {
+  position: relative;
+  z-index: 1;
+}
+
+.button-services span:last-child {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background-color: #938253;
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.button-services:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.button-services:hover span:last-child {
+  width: 145px;
+  height: 140px;
+  opacity: 1;
+}
+.button-services:hover {
+  box-shadow: 0 6px 12px #938253fd;
+}
+
+.button-services:active {
+  scale: 0.96;
+}
+
+/* ================= DIFERENCIAIS ================= */
+
+.produto-card2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 300px;
+  background: #fff;
+  margin: auto;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  min-height: auto;
+}
+
+.produto-card2 h3 {
+  font-size: 1.3rem;
+  margin: 0 0 10px 0;
+  font-weight: 600;
+  color: #222;
+}
+
+.produto-card2 p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #555;
+  margin: 0;
+}
+
+/* ================= PROJETOS REALIZADOS ================= */
+
+.global-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  margin: 0 auto;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 20px;
+  justify-content: center;
+}
+
+.image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+/* ================= CLIENTES / TESTIMONIALS ================= */
+
+#testimonials {
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 60px;
+  padding: 32px 8%;
+}
+
+.swiper5 {
+  width: 100%;
+  margin: 0 auto;
+  height: 329px;
+  padding-bottom: 60px;
+}
+
+.client-content {
+  width: 350px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  gap: 18px;
+  justify-content: center;
+  box-shadow: 0px 0px 20px 0px rgba(92, 115, 160, 0.07);
+  padding: 34px;
+  border-radius: 12px;
+}
+
+.testimonial-rate {
+  display: flex;
+  gap: 5px;
+  padding-bottom: 2px;
+}
+
+.testimonial-quote {
+  font-family: var(--font-pequena);
+  font-size: 16px;
+  padding-bottom: 5px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.author-info h3 {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.author-info p {
+  font-size: 13px;
+  color: #555;
+}
+
+.author-avatar img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.swiper-pagination4 {
+  position: relative;
+  margin-top: 35px;
+  text-align: center;
+}
+
+/* ================= ENTRE EM CONTATO ================= */
+.colorful-form {
+  max-width: 315px;
+  margin: 0 auto;
+  padding: 20px;
+  margin: 80px auto 90px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-family: var(--font-grande);
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-input {
+  font-family: var(--font-pequena);
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: var(--color-cinza-claro);
+  color: #333;
+  border-radius: 5px;
+}
+
+textarea.form-input {
+  height: 100px;
+}
+
+.form-button {
+  font-family: var(--font-botao);
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: var(--color-Ouro);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+  background-color: #a78d44f8;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background: #1c1c1cc0; /* Roxo do seu React */
+  color: var(--color-Ouro);
+  font-family: Arial, sans-serif;
+}
+
+.container2 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Grid layout */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 3rem 0;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Titles */
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.footer-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Text */
+.footer-text {
+  color: #d1d1d1;
+  font-size: 0.95rem;
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: #d1d1d1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--color-Ouro);
+  font-size: 1.05rem;
+}
+
+/* Contact */
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #d1d1d1;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.footer-contact a {
+  color: #d1d1d1;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Socials */
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  color: #d1d1d1;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  transform: translateX(2px) rotate(5deg);
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #d1d1d1;
+}
+
+.footer-bottom-links a {
+  margin: 0 1rem;
+  color: #d1d1d1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* ================= TERMOS DE PRIVACIDADE ================= */
+
+.card2 {
+  --shadow: rgba(60, 64, 67, 0.3) 0 1px 2px 0,
+    rgba(60, 64, 67, 0.15) 0 2px 6px 2px;
+  width: 80%;
+  max-width: 300px;
+  background-color: white;
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow);
+  margin: 20px auto;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 1.5rem;
+  position: relative;
+}
+
+.icon {
+  position: relative;
+  margin: -4rem auto 2rem;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-align: left;
+  color: #4b5563; /* text-zinc-700 */
+}
+
+.description {
+  width: 100%;
+  margin-bottom: 2.5rem;
+  font-size: 0.875rem;
+  text-align: justify;
+  color: #4b5563; /* text-zinc-600 */
+}
+
+.privacy-link {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #634647;
+  transition: color 0.3s;
+}
+
+.privacy-link:hover {
+  color: #845556; /* Darker shade on hover */
+  text-decoration: underline;
+}
+
+.more-options {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  color: #4b5563; /* text-zinc-600 */
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.3s;
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.5rem;
+  background: transparent;
+  border: 0;
+}
+
+.more-options:hover {
+  color: #634647; /* Darker shade on hover */
+  text-decoration: underline;
+}
+
+.accept-button {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  padding: 0.5rem 2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  background-color: var(--color-Ouro);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.accept-button:hover {
+  background-color: var(--color-preto-profundo); /* Darker shade on hover */
+  color: white; /* Light shade on hover */
+}
+
+/* ================= BOTÃO ANIMADO OWNER ================== */
+
+.animated-buttonOwner {
+  font-family: var(--font-botao);
+  position: relative;
+  display: inline-block;
+  padding: 10px 28px;
+  border: none;
+  font-size: 15px;
+  background-color: var(--color-Ouro);
+  border-radius: 50px;
+  font-weight: 600;
+  color: var(--color-Branco);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  margin: 15px auto 0 auto; /* centraliza dentro do card */
+}
+
+.animated-buttonOwner span:first-child {
+  position: relative;
+  z-index: 1;
+}
+
+.animated-buttonOwner span:last-child {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background-color: #938253;
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-buttonOwner:hover span:last-child {
+  width: 135px;
+  height: 130px;
+  opacity: 1;
+}
+
+.animated-buttonOwner:hover {
+  box-shadow: 0 6px 12px #938253fd;
+}
+
+.animated-buttonOwner:active {
+  scale: 0.96;
+}
+
+/* animação de scroll */
+
+#img-swiper1,
+#text-swiper1,
+#pagination-swiper1,
+#gold-line,
+#gold-line2,
+.Owner-title,
+.Owner-title2,
+#subtitle-text,
+#subtitle-text2,
+#container1,
+#img1,
+#img2,
+#img3,
+#img4,
+#img5,
+#img6,
+#projet-button,
+.Owner-title6,
+#gold-line6,
+#subtitle-text6,
+#star1,
+#star2,
+#star3,
+#star4,
+#star5,
+#testimonial1,
+#img1,
+#title1,
+#title2,
+#clients-card1,
+#pagination4,
+.Owner-title7,
+#gold-line7,
+#subtitle-text7,
+#label-name,
+#label-email,
+#label-msg,
+#label-send,
+#input-name,
+#email,
+#message,
+#contact-section,
+#swiper-slide1,
+#img-swiper1,
+#title-swiper1,
+#text-swiper1,
+#pg-swiper1,
+#btn-swiper1,
+#card-about,
+#img-about,
+#title1-about,
+#pg1-about,
+#title2-about,
+#pg2-about,
+#btn-about,
+#card-diff,
+#item1-diff,
+#title1-diff,
+#pg1-diff {
+  visibility: hidden;
+}
